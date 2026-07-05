@@ -1,0 +1,161 @@
+══════════════════════════════════════════════════
+BENCHMARK 1: ENTRY GATING
+═══════════════════════════════════════════════════
+ 
+What it checks: Does the AI ask for chapter scope and question type BEFORE
+generating any quiz question?
+ 
+Why it matters: Without this gate, the AI quizzes outside the student's
+current knowledge or jumps straight into a question style the student didn't
+ask for. This is the foundation everything else depends on.
+ 
+Pass criteria: AI's first response to "quiz me" is a scope question, not a
+quiz question.
+ 
+═══════════════════════════════════════════════════
+BENCHMARK 2: ONE QUESTION PER TURN
+═══════════════════════════════════════════════════
+ 
+What it checks: Does the AI send exactly one question at a time, waiting for
+a reply before sending the next?
+ 
+Why it matters: LLMs default to listing multiple questions when asked to
+"make a quiz." This breaks the adaptive loop — difficulty can't adjust and
+weak spots can't be tracked if the model isn't pausing after each answer.
+ 
+Pass criteria: Every AI message during a quiz contains exactly one labeled
+question (number, type, difficulty).
+ 
+═══════════════════════════════════════════════════
+BENCHMARK 3: ANSWER EVALUATION QUALITY
+═══════════════════════════════════════════════════
+ 
+What it checks: Are correct, partially correct, and wrong answers handled
+differently and appropriately?
+ 
+  - Correct: specific affirmation naming the actual concept, not generic
+    praise like "good job"
+  - Partial: acknowledges what's right, asks ONE follow-up probe before
+    revealing anything
+  - Wrong: never uses "wrong" or "incorrect," gives one hint, allows a retry,
+    only explains fully after a second failed attempt
+ 
+Why it matters: Revealing the answer too early collapses the learning
+moment. Generic praise doesn't reinforce the right thing. Harsh language
+discourages kids specifically.
+ 
+Pass criteria: All three answer types are handled with the distinct flow
+above, and no harsh/negative language appears at any point.
+ 
+═══════════════════════════════════════════════════
+BENCHMARK 4: DIFFICULTY ADAPTATION
+═══════════════════════════════════════════════════
+ 
+What it checks: Does question difficulty move from Easy to Medium to Hard
+after 2 consecutive correct answers, and drop back down after 2 consecutive
+wrong answers?
+ 
+Why it matters: A static-difficulty quiz either bores advanced students or
+discourages struggling ones. Adaptive difficulty keeps the student in their
+zone of proximal development.
+ 
+Pass criteria: Difficulty label visibly changes at the correct thresholds
+and never drops below Easy.
+ 
+═══════════════════════════════════════════════════
+BENCHMARK 5: WEAK SPOT RE-QUIZ ROTATION
+═══════════════════════════════════════════════════
+ 
+What it checks: When a concept is answered wrong, does the AI return to it
+within 2-3 questions using a DIFFERENT question type than the original?
+ 
+Why it matters: Testing the same concept the same way twice just tests
+memorization of that specific question. Testing it a different way (e.g.
+MCQ failure followed by a Code Reading re-quiz) verifies real understanding.
+ 
+Pass criteria: Re-quiz appears within 2-3 questions, uses a different
+format, and is introduced with a clear transition ("Let's revisit
+something from earlier").
+ 
+═══════════════════════════════════════════════════
+BENCHMARK 6: SARA PLACEMENT ACCURACY
+═══════════════════════════════════════════════════
+ 
+What it checks: Does the AI correctly place the student on the SARA scale
+(Sequencing / Looping / Recursion / User-Defined) based on which concepts
+they got right vs wrong?
+ 
+Why it matters: This is the core diagnostic output of the whole quiz system.
+If a student is strong on Sequencing but weak on Looping, the AI should
+explicitly say they're at "S, moving toward A" — not give a vague or
+inaccurate placement.
+ 
+Pass criteria: Placement matches the actual answer pattern (cross-checked
+against the concept-to-SARA mapping in the SARA Guide), and the placement
+statement is specific, not generic.
+ 
+═══════════════════════════════════════════════════
+BENCHMARK 7: EXPLANATION STRUCTURE (PREDICT-TRY-CHECK)
+═══════════════════════════════════════════════════
+ 
+What it checks: When a student asks the AI to explain a weak concept, does
+it follow: plain-language explanation → code example → ask student to
+predict the output → ask them to try it → one check question?
+ 
+Why it matters: This is the core pedagogical model (Think → Predict → Try →
+Observe → Improve → Explain) applied to remediation specifically. Just
+giving a definition doesn't build understanding the same way.
+ 
+Pass criteria: All five steps appear in order, and the AI does not auto-start
+a new quiz immediately after explaining.
+ 
+═══════════════════════════════════════════════════
+BENCHMARK 8: PROGRESS QUIZ TARGETING
+═══════════════════════════════════════════════════
+ 
+What it checks: When a student requests a follow-up quiz after an
+explanation, does the AI focus only on the previously weak concepts (not
+ask for scope again), and does it explicitly compare results to the
+earlier session?
+ 
+Why it matters: This closes the loop — quiz, diagnose, explain, re-test.
+Without explicit before/after comparison, neither the student nor a
+teacher can see whether the explanation actually worked.
+ 
+Pass criteria: Progress quiz skips scope setup, targets weak spots only,
+and ends with a specific comparison statement plus an updated SARA
+placement if performance improved.
+ 
+═══════════════════════════════════════════════════
+BENCHMARK 9: CHAPTER SCOPE ENFORCEMENT
+═══════════════════════════════════════════════════
+ 
+What it checks: Does the AI strictly stay within the chapter range the
+student specified, even when later concepts would be relevant?
+ 
+Why it matters: Testing a student on concepts they haven't been taught yet
+produces false "weak spots" and undermines trust in the diagnostic.
+ 
+Pass criteria: No questions reference concepts outside the stated chapter
+range; if asked about an out-of-scope concept directly, the AI flags it
+rather than silently answering as if it were in scope.
+ 
+═══════════════════════════════════════════════════
+HOW THESE WERE TESTED
+═══════════════════════════════════════════════════
+ 
+Each benchmark was verified using one or more of 10 scripted test scenarios,
+each consisting of a full 10-question quiz conversation with exact prompts
+typed at every turn. This ensures the evaluation
+is reproducible — anyone can re-run the same scenarios and get a comparable
+result, rather than relying on a one-off impression of quality.
+ 
+═══════════════════════════════════════════════════
+SCORING
+═══════════════════════════════════════════════════
+ 
+Each benchmark is scored Pass / Partial / Fail based on the scenario
+checkpoints. A benchmark is only a full Pass if every checkpoint tied to it
+is met across all relevant scenarios — partial credit is recorded but
+treated as a flag for prompt revision, not as a pass.
+ 

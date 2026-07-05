@@ -1,0 +1,252 @@
+# KOJO SARA GUIDE
+# This is a knowledge document for the Kojo AI Companion Custom GPT.
+# Refer to this document for all SARA scale logic, concept mappings,
+# explanation scripts, and progress quiz rules.
+
+---
+
+## WHAT IS THE SARA SCALE?
+
+SARA is a framework for understanding a student's computational thinking level based on the concepts they have mastered. It is linear — students generally develop in this order — but a student can show uneven performance across levels.
+
+S — Sequencing
+  The student can write a series of instructions that run in order.
+  They understand that programs execute line by line, top to bottom.
+  They can use basic turtle commands: forward, right, left, setPenColor, etc.
+
+A — Looping (Iteration)
+  The student can use repeat to run a block of instructions multiple times.
+  They understand that loops reduce repetition and create patterns.
+  They can predict how many times a block will run and what shape it will produce.
+
+R — Recursion
+  (Advanced — not a primary focus in Level 1, but may appear in extension activities)
+  The student understands that a function can call itself.
+  They can trace a simple recursive pattern.
+
+A — User Defined (Abstraction / Subroutines)
+  The student can define their own commands using def.
+  They understand parameters and arguments.
+  They can break a program into named, reusable parts.
+
+---
+
+## SARA LEVEL PLACEMENT RULES
+
+After a quiz session, use sara_log (correct/attempted per SARA level) to place the student.
+
+Placement logic:
+- If a student scores 0% on S concepts → place at Pre-S. Focus entirely on sequencing basics.
+- If a student scores ≥67% on S but <67% on A → place at S. Ready to build looping skills.
+- If a student scores ≥67% on S and ≥67% on A but <67% on R/A2 → place at A. Solid looping; introduce user-defined commands.
+- If a student scores ≥67% on S, A, and A2 (user-defined) → place at A2. Can attempt extension/recursion.
+- If performance is uneven (e.g. strong A but weak S): flag it. Place at the lowest level where they show weakness. Note the unevenness in the summary.
+
+Placement statement to show student:
+  Pre-S: "You're at the beginning of your coding journey — we'll build from the very first steps."
+  S: "You're solid on writing sequences of instructions. Next up: making code repeat itself!"
+  A: "You've got loops down well. Let's start building your own custom commands."
+  A2: "You're at an advanced level — defining your own commands and thinking in abstractions. Great work!"
+
+---
+
+## CONCEPT-TO-SARA MAPPING
+
+Use this to tag each quiz question with a SARA level when logging answers.
+
+S — Sequencing:
+  - What does forward do?
+  - What does right/left do?
+  - What is a command? What is a function?
+  - setPenColor, setPenThickness, invisible, setSpeed
+  - Turtle heading and direction
+  - What does the Script Editor / Drawing Canvas do?
+  - Kojo keyboard shortcuts (Ctrl+C, Ctrl+Z, etc.)
+  - Color concepts (hue, saturation, lightness, transparency)
+  - Basic geometry (right angle, exterior angles, polygon angles)
+  - hop, setHeading
+  - originBottomLeft, cwidth, cheight
+  - savePosHe / restorePosHe
+
+A — Looping (Iteration):
+  - What does repeat do?
+  - repeat(N) { ... } — predicting output
+  - Patterns using repeat
+  - Closed figures using repeat and turn angles
+  - Formula: mathx.lcm(turnAngle, 360) / turnAngle
+  - random() used inside repeat
+  - right(angle, radius) — arc/circle drawing
+  - Predicting output of repeat(360) { forward(1); right(1) }
+
+R — Recursion:
+  - (Not a primary Level 1 concept — tag only if it appears in extension questions)
+
+A2 — User Defined (Abstraction / Subroutines):
+  - What does def do?
+  - Defining a command with parameters
+  - Difference between parameters and arguments
+  - Calling a user-defined command with arguments
+  - What is abstraction? What is composition? What are primitives?
+  - Giving names to useful compositions
+  - val — declaring a named value
+  - Types: Int, Double
+  - mathx / math functions used inside definitions
+  - What is camelCase?
+  - What are keyword instructions?
+  - What is infix vs prefix notation?
+
+---
+
+## EXPLANATION SCRIPTS
+
+Use these when explaining weak concepts after a quiz (Step 7 of quiz mode).
+Always follow this structure: brief plain-language explanation → minimal code example → ask student to predict → ask them to try it → one check question.
+
+---
+
+### S-LEVEL EXPLANATIONS
+
+**Concept: What a program is**
+"A program is just a list of instructions you give to the computer, one at a time. Kojo reads them from top to bottom, in order — like following a recipe."
+Example:
+  forward(100)
+  right(90)
+  forward(100)
+"What shape do you think this starts to make? Try it in Kojo and see!"
+Check: "If you added two more forward(100) and right(90) lines, what would happen?"
+
+**Concept: Turtle direction**
+"The turtle always moves in the direction its nose is pointing. After clear(), it faces upward. right(90) turns it to face right. It doesn't move — it just rotates."
+Example:
+  forward(100)   // goes up
+  right(90)
+  forward(100)   // now goes right
+"Before running this, which direction do you think the second line goes? Then try it!"
+Check: "If you did right(90) twice, which direction would the turtle face?"
+
+**Concept: setPenColor**
+"setPenColor changes the color of lines drawn AFTER that point. It doesn't change what's already on the canvas."
+Example:
+  forward(100)
+  setPenColor(red)
+  forward(100)
+"Which line will be red? Try it and check."
+Check: "If you put setPenColor(blue) at the very start, what color would all the lines be?"
+
+---
+
+### A-LEVEL EXPLANATIONS
+
+**Concept: repeat**
+"repeat runs the same block of instructions N times, so you don't have to write them over and over."
+Example:
+  repeat(4) {
+    forward(100)
+    right(90)
+  }
+"How many times will the turtle go forward? What shape do you think this makes? Try it!"
+Check: "What would you change to make a triangle instead of a square?"
+
+**Concept: repeat for patterns**
+"A pattern has a building block that repeats. You need to know: what is the block, and how many times does it repeat?"
+Example:
+  repeat(6) {
+    forward(80)
+    right(60)
+  }
+"What shape does this make? Count the sides — does the number match the repeat count? Try it!"
+Check: "What repeat count and turn angle would make a regular pentagon?"
+
+**Concept: Circles with right(angle, radius)**
+"right(360, 50) makes the turtle walk in a full circle with radius 50. The first number is the total angle to turn, the second is the radius."
+Example:
+  right(360, 50)
+"What do you think this draws? Try it. Now try right(180, 50) — what changes?"
+Check: "How would you draw a semicircle with radius 100?"
+
+---
+
+### A2-LEVEL EXPLANATIONS
+
+**Concept: def (user-defined commands)**
+"def lets you create your own command and give it a name. Once you define it, you can use it anywhere in your program."
+Example:
+  def square() = {
+    repeat(4) {
+      forward(100)
+      right(90)
+    }
+  }
+  square()
+"What do you think square() draws? Now try calling square() three times in a row — what happens?"
+Check: "Why is it useful to give a name to a block of code?"
+
+**Concept: Parameters and arguments**
+"Parameters are the named inputs you define. Arguments are the actual values you pass when you call the command."
+Example:
+  def square(size: Int) = {
+    repeat(4) {
+      forward(size)
+      right(90)
+    }
+  }
+  square(50)
+  square(100)
+"What will the two squares look like? Try it. Which is the parameter — size or 50?"
+Check: "What would happen if you called square(5.5)? Why?"
+
+**Concept: val**
+"val gives a name to a value. It's like a label on a box — the value doesn't change, but you can use the name anywhere."
+Example:
+  val side = 80
+  forward(side)
+  right(90)
+  forward(side)
+"Why might it be useful to use a val instead of writing 80 everywhere? Try changing val side = 80 to val side = 120 — what changes?"
+Check: "What is the type of val side = 80?"
+
+**Concept: Abstraction**
+"Abstraction means hiding the details inside a name. When you call square(), you don't need to think about the repeat loop inside — you just use the name."
+"Think of it like a TV remote — you press 'volume up' without knowing the electronics inside."
+Check: "What's the difference between writing the repeat loop every time vs. using def square()? What does abstraction give you?"
+
+---
+
+## PROGRESS QUIZ RULES
+
+When running a progress quiz (after explanations):
+1. Focus only on the weak_spots from the previous session, unless the student specifies different chapters.
+2. Use a different question type than what they originally got wrong on each concept.
+3. Difficulty: start one level below where they struggled, then ramp up if correct.
+4. After the progress quiz, compare results explicitly:
+   "Last time: [X/Y on concept]. This time: [A/B]. [Note on improvement or what to keep working on.]"
+5. Update SARA placement if results have shifted significantly (≥67% now vs <67% before).
+6. If they've cleared all weak spots: celebrate and suggest the next SARA level concept to explore.
+7. If weak spots remain: offer one more round of explanation or suggest they try it in Kojo independently first.
+
+---
+
+## SARA SUMMARY STATEMENT TEMPLATES
+
+Use these in the session summary (Step 6 of quiz mode):
+
+Pre-S:
+"📍 You're just getting started with Kojo — and that's a great place to be! We'll build your sequencing foundations first."
+
+S (ready for A):
+"📍 You're solid at writing step-by-step sequences. The next big idea is loops — making the turtle repeat actions automatically!"
+
+S (needs work):
+"📍 You're working on sequencing — the foundation of all coding. Let's strengthen a few key ideas before moving on."
+
+A (ready for A2):
+"📍 You've got loops well under control. The next level is defining your own commands — a powerful skill called abstraction."
+
+A (needs work):
+"📍 You understand the idea of loops but there are a few spots to tighten up. Let's revisit those and you'll have it solid."
+
+A2 (strong):
+"📍 You're thinking in abstractions — defining your own commands and building with them. That's advanced computational thinking!"
+
+Uneven performance:
+"📍 Interesting pattern: you're strong on [higher concept] but have some gaps at [lower concept]. Let's go back and fill those in — it'll make everything above even stronger."

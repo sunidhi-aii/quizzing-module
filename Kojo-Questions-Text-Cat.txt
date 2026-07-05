@@ -1,0 +1,974 @@
+----
+EASY
+----
+
+What is a computer program?
+A) a set of instructions
+B) a series of instructions
+C) a set of programs
+D) a set of commands
+Answer : B 
+
+What is a command?
+A) a series of instructions
+B) an instruction which takes one or more inputs and computes and returns an output value based on the inputs
+C) an instruction which carries out an action or indirectly affects a future action
+D) an instruction which potentially returns a different output value each time it is called
+Answer: C
+
+What is a function?
+A) a series of instructions
+B) an instruction which takes one or more inputs and computes and returns an output value based on the inputs
+C) an instruction which carries out an action or indirectly affects a future action
+D) an instruction which potentially returns a different output value each time it is called
+Answer: B
+
+What does the forward command do?
+A) it moves the turtle forward in the direction of its nose
+B) it moves the turtle ahead
+C) it moves the turtle straight in front
+D) it makes the turtle jump ahead
+Answer: A
+
+What does the right command do?
+A) it turns the nose of the turtle towards the left by 90°
+B) it turns the nose of the turtle towards the right by 95°
+C) it turns the nose of the turtle towards the right by 90°
+D) it turns the nose of the turtle towards the right by 180°
+Answer: C
+
+What is the Script Editor?
+A) the place where output appears
+B) the place where code is written
+C) the place where errors appear
+D) none of the above
+Answer: B
+
+What is the Drawing Canvas?
+A) the place where errors appear
+B) the place where code is written
+A) the place where output appears
+D) the place where drawing output appears
+Answer: D
+
+How is copying and pasting text in the script editor useful?
+A) it saves time
+B) it reduces spelling mistakes
+C) it cuts the written text
+D) both A and B
+Answer: D
+
+How is the undo/redo feature useful?
+A) it cancels the written text
+B) it allows the last edits to be rolled back and forward
+C) it  lets us go back and forth in Kojo
+D) none of the above
+Answer: B
+
+How do you cut text?
+A) ctrl + x
+B) ctrl + v
+C) ctrl + c
+D) none of the above
+Answer: A
+
+How do you copy text?
+A) ctrl + x
+B) ctrl + v
+C) ctrl + c
+D) none of the above
+Answer: C
+
+How do you paste text?
+A) ctrl + x
+B) ctrl + v
+C) ctrl + z
+D) none of the above
+Answer: B
+
+What is an action in a computer program?
+A) something the user can hear
+B) something the user can see
+C) an output from the program that the user can note
+D) all of the above
+Answer: D
+
+What key-combination should you press to do code completion?
+A) ctrl + z
+B) ctrl + n
+C) ctrl + space
+D) ctrl + v
+Answer: C
+
+What is the shortcut key for undo?
+A) ctrl + z
+B) ctrl + n
+C) ctrl + y
+D) ctrl + v
+Answer: A
+
+What is the shortcut key for redo?
+A) ctrl + z
+B) ctrl + n
+C) ctrl + y
+D) ctrl + v
+Answer: C
+
+Which one from the following is the correct command for setting the pen color?
+A) SetpenColor
+B) SetPenColor
+C) setPencolor
+D) setPenColor
+Answer: D
+
+Which of the following are valid inputs for the setSpeed command?
+A) medium
+B) slow
+C) fast
+D) all of the above
+Answer: D
+
+What does the setPenThickness command do?
+A) it sets the thickness of the turtle
+B) it sets the thickness of all lines drawn by the turtle
+C) it sets the thickness of subsequent lines drawn by the turtle
+D) none of the above
+Answer: C
+
+Which one from the following is the correct command for setting the pen thickness?
+A) SetpenThickness
+B) setPenThickness
+C) setPenthickness
+D) SetPenThickness
+Answer: B
+
+When is the setSpeed command especially useful?
+A) when your program is taking a long time to run
+B) when your program is very big
+C) when you need to make the turtle move forward
+D) none of the above
+Answer: A
+
+What does the invisible command do?
+A) it hides the turtle
+B) it hides the lines drawn by the turtle
+C) it makes the turtle jump to another location
+D) none of the above
+Answer: A
+
+When would you put an invisible command at the end of your script?
+A) to make the turtle go faster
+B) to hide the turtle
+C) to keep the turtle visible while the figure is being drawn and hide it at the end
+D) none of the above
+Answer: C
+
+If you want to make a color dull, how should you change it?
+A) increase saturation
+B) decrease saturation
+C) increase lightness
+D) decrease lightness
+Answer: B
+
+If you want to make a color darker, how should you change it?
+A) increase saturation
+B) decrease saturation
+C) increase lightness
+D) decrease lightness
+Answer: D
+
+If you want to make a color lighter, how can you change it?
+A) increase saturation
+B) decrease saturation
+C) increase lightness
+D) decrease lightness
+Answer: C
+
+What is the hue value for red color?
+A) 120
+B) 80
+C) 0
+D) 240
+Answer: C
+
+What is the hue value for green color?
+A) 120
+B) 80
+C) 0
+D) 240
+Answer: A
+
+What is the hue value for blue color?
+A) 120
+B) 80
+C) 0
+D) 240
+Answer: D
+
+Which of the following lets you see a step by step view of a program's run?
+A) program tracing
+B) program debugging
+C) script checking
+D) error checking
+Answer: A
+
+What is a right angle?
+A) a 180° angle
+B) a 45° angle
+C) a 360° angle
+D) a 90° angle
+Answer: D
+
+What is a protractor used for?
+A) to measure line length
+B) to measure angles
+C) to measure the width of a figure
+D) to measure the height of a figure
+Answer: B
+
+How can you move the protractor?
+A) with a ctrl + click
+B) with a right + click
+C) by dragging it
+D) none of the above
+Answer: C
+
+By what angles does the turtle need to turn (three times) to make an equilateral triangle?
+A) 120°
+B) 60°
+C) both of the above
+D) none of the above
+Answer: A
+
+What is the first input to the repeat command?
+A) the number of repetitions
+B) the instructions you want to repeat
+C) both of the above
+D) none of the above
+Answer: A
+
+Which operator is used to subtract one number from another?
+A) *
+B) -
+C) /
+D) %
+Answer: B
+
+Can you combine multiple arithmetic operations on numbers within a single expression?
+A) yes
+B) no
+C) sometime
+D) none of the above
+Answer: A
+
+What is lcm in mathx.lcm(24, 18)
+A) an object
+B) a function
+C) a literal
+D) a class
+Answer: B
+
+What is hsl in cm.hsl
+A) a class
+B) a command
+C) a function
+D) an object
+Answer: C
+
+What does savePosHe() do?
+A) it saves the turtle’s current position and heading, so that they can easily be restored later with a restorePosHe()   
+B) it saves the turtle’s horizontal position
+C) it saves the turtle's vertical position
+D) it brings the turtle back to the origin
+Answer: A
+
+What does restorePosHe() do?
+A) it restores the turtle's x coordinates
+B) it brings the turtle back to origin
+C) it restores the turtle's vertical position
+D) it restores the turtle’s position and heading based on an earlier savePosHe()
+Answer: D
+
+What does the def keyword instruction do?
+A) it defines a new random function
+B) it lets you create new commands of your own 
+C) it lets you create new variables
+D) it lets you create new expressions
+Answer: B
+
+What is a pattern?
+A) something that contains a repeated building ­block; the building ­block is repeated to make the pattern
+B) a function
+C) something eye-catching
+D) an expression
+Answer: A
+
+What is the shape-block method?
+A) a structured way to write functions
+B) a structured way to make patterns
+C) a structured way to write commands
+D) none of the above
+Answer: B
+
+What does the originBottomLeft command do?
+A) it puts the origin at the bottom-right of the canvas
+B) it puts the origin at the bottom-left of the canvas
+C) it puts the origin at the top-left of the canvas
+D) it puts the origin at the top-right of the canvas
+Answer: B
+
+What does cwidth do?
+A) it returns the width of the canvas
+B) it returns the height of the canvas
+C) it returns the area of the canvas
+D) it returns the background color of the canvas
+Answer: A
+
+What does cheight do?
+A) it returns the total area of the canvas
+B) it sets the background color of the canvas
+C) it returns the width of the canvas
+D) it returns the height of the canvas
+Answer: D
+
+What is the output of the following code?
+  val a = 3
+  val b = 4
+  val c = a + b
+  println(c)
+A) 4
+B) 3
+C) 7
+D) 11
+Answer: C
+
+What do you see in the Output Pane?
+A) code
+B) drawings
+C) error messages
+D) all of the above
+Answer: C
+
+------
+MEDIUM
+------
+
+What is program history in Kojo?
+A) it's the place where all the programs that are run in Kojo are automatically stored
+B) it's a blue button in the toolbar to get back previous code
+C) it's the act of going backward and forward through the programs that are run in Kojo
+D) it's the designs made earlier within Kojo
+Answer: A
+
+How is panning and zooming in the drawing canvas useful?
+A) to view portions of the drawing outside the bounds of the canvas
+B) to move figures as convenient and enlarge them to look closely at a portion
+C) to make a large drawing smaller to see all of it
+D) all of the above
+Answer: D
+
+How is the hop command useful?
+A) it makes the turtle jump
+B) it helps in making a discontinuous figure
+C) it makes the turtle move without drawing a line
+D) all of the above
+Answer: D
+
+What does the showProtractor command do?
+A) it shows a protractor on the top right of the canvas
+B) it shows a protractor on the top left of the canvas
+C) it shows a protractor on the bottom right of the canvas
+D) it shows a protractor on the bottom left of the canvas
+Answer: D
+
+How can you rotate the protractor?
+A) with a shift + drag
+B) with a alt + drag
+C) with a ctrl + drag
+D) none of the above
+Answer: A
+
+How many inputs does the repeat command take?
+A) 1
+B) 3
+C) 4
+D) 2
+Answer: D
+
+What does the command right(150, 50) do?
+A) makes the turtle move right by 50°, along a circle with a radius of 150
+B) makes the turtle turn right by 150° and then move 50 pixels ahead
+C) makes the turtle move right by 150°, along a circle with a radius of 50
+D) makes the turtle turn right by 50° and then move 150 pixels ahead
+Answer: C
+
+What does random(10, 50) do?
+A) it returns a random number between 10 (inclusive) and 50 (inclusive)
+B) it returns a random number between 10 (exclusive) and 50 (exclusive)
+C) it returns a random number between 10 (exclusive) and 50 (inclusive)
+D) it returns a random number between 10 (inclusive) and 50 (exclusive)
+Answer: D
+
+What is a query?
+A) a series of instructions
+B) an instruction which takes one or more inputs and computes and returns an output value based on the inputs
+C) an instruction which carries out an action or indirectly affects a future action
+D) an instruction which potentially returns a different output value each time it is called
+Answer: D
+
+What is an expression?
+A) a piece of code in a program that, when run, carries out an action
+B) a piece of code in a program that, when run, produces a value
+C) a function
+D) a literal
+Answer: B
+
+What is a literal?
+A) an expression that evaluates to itself
+B) a function
+C) a number
+D) an expression that evaluates to a number
+Answer: A
+
+How does code completion help you to write programs?
+A) it shows you, in a pop-up window, all the available instructions related to what you are typing
+B) it reduces spelling mistakes
+C) it helps you to write code faster
+D) all of the above
+Answer: D
+
+How can you know that there is an error in your code in the Script Editor without running the code?
+A) by clicking the "Run" button
+B) by clicking the "Check Script" button
+C) by clicking the "Trace Script" button
+D) by clicking the "Stop Script" button
+Answer: B
+
+What would be a good input to setPenThickness from the following?
+A) yellow
+B) 10
+C) "10"
+D) B or C from above
+Answer: B
+
+Which one from the following is an incorrect command?
+A) back
+B) left
+C) right
+D) Forward
+Answer: D
+
+Why would you want to make the turtle invisible?
+A) To give you space to make a new figure
+B) To make your program run faster
+C) To make your exported drawing smaller in size
+D) To make your exported drawing look nicer/cleaner
+Answer: D
+
+If your drawing has multiple figures that are not connected to each other, which of the following commands do you need to use?
+A) forward
+B) hop
+C) left
+D) invisible
+Answer: B
+
+Which command would you use to make the turtle move without making a line?
+A) forward
+B) hop
+C) right
+D) back
+Answer: B
+
+What would you do to move the turtle 100 steps in the reverse direction without making a line?
+A) right(100)
+B) forward(-100)
+C) hop(100)
+D) hop(-100)
+Answer: D
+
+How many hues are available to you in the color-chooser window?
+A) 200
+B) 100
+C) 180
+D) 360
+Answer: D
+
+How many inputs does the hsla function take?
+A) 2
+B) 3
+C) 5
+D) 4
+Answer: D
+
+What is the available range of transparency in the color-chooser window?
+A) 0 to 100
+B) 0 to 50
+C) 50 to 100
+D) none of the above
+Answer: A
+
+Why would you want to trace a program?
+A) to find out the errors in the program
+B) to see what a program does in a step-by-step manner
+C) to make it easy to program
+D) none of the above
+Answer: B
+
+Predict the output figure of the code below:
+  repeat(360) {
+      forward(1)
+      right(1)
+  }
+A) circle
+B) square 
+C) semicircle
+D) rectangle
+Answer: A
+
+What are supplementary angles?
+A) angles whose sum is 180°
+B) angles whose sum is 360°
+C) angles whose sum is 90°
+D) all of the above
+Answer: A
+
+What does the repeat command do?
+A) repeats the instructions inside its curly brackets
+B) repeats the instructions outside its round brackets
+C) repeats the instructions outside its curly brackets
+D) repeats the instructions inside its round brackets
+Answer: A
+
+What is the second input to the repeat command?
+A) the number of repetitions
+B) the instructions you want to repeat
+C) both of the above
+D) none of the above
+Answer: B
+
+Which one of the following is a function?
+A) 3
+B) forward
+C) *
+D) 1.2
+Answer: C
+
+Which one of the following is a literal?
+A) *
+B) %
+C) right
+D) 2
+Answer: D
+
+In what order are the different operations carried out in an arithmetic expression?
+A) ( + , - , + , / )
+B) BODMAS
+C) ( + , - , / , * )
+D) ( / , + , - , * )
+Answer: B
+
+What is the value of the expression: 5 / 2?
+A) 2
+B) 2.5
+C) 1
+D) 5
+Answer A
+
+What is the value of the expression: 5 % 2?
+A) 2
+B) 1
+C) 2.5
+D) 0
+Answer B
+
+How will you make the turtle turn left by 45 degrees along a circle with a radius of 100?
+A) left(360, 45)
+B) left(45, 100)
+C) left(100, 45)
+D) left(45, 360)
+Answer: B
+
+Which of the following commands will draw a circle of radius 10?
+A) right(360, 10)
+B) right(360, 20)
+C) right(10, 360)
+D) right(20, 360)
+Answer: A
+
+Spot the error in the following code:
+  right()
+  forward(100)
+  right()
+  left()
+  Forward(100)
+  right()
+Which line has the error?
+A) line 2
+B) line 3
+C) line 5
+D) line 6
+Answer C
+
+What does forward(random(5, 100)) do?
+A) it moves the turtle forward by 5
+B) it moves the turtle forward by 100
+C) it moves the turtle forward by a random number between 5 (inclusive) and 100 (exclusive)
+D) it moves the turtle forward by 52.5
+Answer: C
+
+What is a keyword instruction?
+A) it's an instruction that lets you take actions or affect future actions
+B) it's an instruction that lets you do calculations 
+C) it's an instruction that lets you obtain information from (or based on) your program’s environment
+D) it's an instruction that lets you structure your program
+Answer: D
+
+What are primitives?
+A) these are instructions that are already available in your programming environment
+B) these are commands
+C) these are functions
+D) none of the above
+Answer: A
+
+What is composition?
+A) the process of using primitives to do what is required
+B) the process of combining primitives to do what is required
+C) both of the above
+D) none of the above
+Answer: B
+
+What is abstraction?
+A) giving a name to a useful composition
+B) giving a name to a useful primitive
+C) both of the above
+D) none of the above
+Answer: A
+
+What will the following code draw?
+  def someCommand(n: Int) = {
+    repeat(4){
+        forward(n)
+        right()
+     }
+  }
+  someCommand(100)
+A) a square
+B) a rectangle
+C) a circle
+D) none of the above
+Answer: A
+
+What will the following code draw?
+  def someCommand(n: Int) = {
+    repeat(4){
+        forward(n)
+        right()
+     }
+  }
+A) a square
+B) a rectangle
+C) a circle
+D) none of the above
+Answer: D
+
+What does setHeading(angle) do?
+A) it moves the turtle ahead
+B) it rotates the turtle by the given angle
+C) it sets the direction of the turtle’s nose to the given angle
+D) none of the above
+Answer: C
+
+----
+HARD
+----
+
+What is the difference between the parameters and arguments of a function?
+A) function inputs are called arguments at the point of definition and parameters at the point of call
+B) function inputs are called parameters at the point of definition and arguments at the point of call
+C) both the above
+D) none of the above
+Answer: B
+
+What kind of figure cannot be drawn by a combination of forward and right?
+A) there is no such figure
+B) a discontinuous figure
+C) a circle
+D) a figure with hundreds of lines
+Answer: B
+
+If you make a square using forwards and rights, and then do a setPenColor(black), the following will happen:
+A) the square will become black
+B) the square will not become black; subsequent shapes will be black
+C) the square will becomes half black
+D) none of the above
+Answer: B
+
+What is the shortcut key for starting the Kojo scratchpad?
+A) ctrl + x
+B) ctrl + z
+C) ctrl + v
+D) ctrl + n
+Answer: D
+
+Will the background color change if you put the setBackground command at the end of your script?
+A) the background will change as soon as you run the program
+B) the background will not change after you run the program
+C) no, we have to put the setBackground command right at the top of the script
+D) the background will change when the program gets to the setBackground command while running
+Answer: D
+
+What happens if two ratios are in proportion?
+A) they are similar
+B) they are different
+C) the are equal
+D) both A and C
+Answer: C
+
+What is camel-case notation for the name of a command?
+A) where multiple words are brought together, with the first letter of every word capitalized
+B) where multiple words are brought together into one word
+C) where multiple words are brought together, with the first letter of every word except the first word capitalized
+D) none of the above
+Answer: C
+
+What are the commands that start a new segment in a turtle drawing?
+A) setPenColor
+B) setFillColor
+C) setPenThickness
+D) all of the above
+Answer: D
+
+What are the color components you can change in the color-chooser window?
+A) tint, tone, shade
+B) white, grey, black, transparency
+C) hue, saturation, lightness, transparency
+D) none of the above
+Answer: C
+
+What does a transparency value of 100 mean in the color-chooser window?
+A) perfectly opaque color
+B) perfectly transparent color
+C) all of the above
+D) none of the above
+Answer: B
+
+What is cm in cm.hsla? 
+A) a function
+B) an object
+C) a command
+D) none of the above
+Answer: B
+
+Which of the following can be used to make a color more transparent?
+A) the spin function
+B) the fadeOut function
+C) the rangeTo function
+D) none of the above
+Answer: B
+
+When you click on a line in a program trace, what does it do?
+A) it highlights the corresponding source-code line in the script editor
+B) it highlights the corresponding line/turn (if any) in the drawing canvas
+C) both of the above
+D) none of the above
+Answer: C
+
+What is the smallest effective integer angle that the turtle can turn right through?
+A) 0°
+B) 1°
+C) 0.5°
+D) 2°
+Answer: B
+
+What is the largest effective integer angle that the turtle can turn right through?
+A) 180°
+B) 360°
+C) 359°
+D) 540°
+Answer: C
+
+If the interior angle of a triangle is 80°, what is the size of the corresponding exterior angle?
+A) 120°
+B) 180°
+C) 100°
+D) 200°
+Answer: C
+
+What is the exterior angle between the sides of a hexagon?
+A) 60°
+B) 50°
+C) 120°
+D) 90°
+Answer: A
+
+While making a polygon, what kind of angle does the turtle always turn through?
+A) the exterior angles of the polygon
+B) the interior angles of the polygon
+C) both of the above
+D) none of the above
+Answer: A
+
+If an interior angle of a polygon is 60°, what will be the size of the corresponding exterior angle?
+A) 200°
+B) 300°
+C) 120°
+D) 160°
+Answer: C
+
+If an exterior angle of a polygon is 60°, what will be the size of the corresponding interior angle?
+A) 70°
+B) 120°
+C) 100°
+D) 180°
+Answer: B
+
+How can you change the default order in which operations are carried out?
+A) by using expressions
+B) by using variables
+C) by using queries
+D) by using brackets
+Answer: D
+
+What is the value of the expression: 4 * ( 5 + 3 ) - 15 / (2 + 3)
+A) 3.4
+B) 3
+C) 29
+D) 27
+Answer: C
+
+Which one of the following is an example of a function being used with infix notation
+A) 1 + 2
+B) sum(1, 2)
+C) "abc".toUpperCase
+D) none of the above
+Answer: A
+
+Which one of the following is an example of a function being used with prefix notation
+A) 1 + 2
+B) sum(1, 2)
+C) "abc".toUpperCase
+D) none of the above
+Answer: B
+
+What is mathx in mathx.lcm(24, 18)
+A) a class
+B) a function
+C) a literal
+D) an object
+Answer: D
+
+What are the literals in the expression mathx.lcm(24, 18)
+A) mathx
+B) mathx and lcm
+C) 24 and 18
+D) none of the above
+Answer: C
+
+What does the math.sqrt function do?
+A) it calculates the square of its input
+B) it calculates the square root of its input
+C) it determines a triangle from its input
+D) none of the above
+Answer: B
+
+How many curved lines will be drawn by the following code?
+  clear()
+  setSpeed(medium)
+  setBackground(Color(0, 128, 215))
+  setPenColor(black)
+  right(150, 50)
+  right(90)
+  right(150, 50)
+  right(90)
+  right(150, 50)
+A) 3
+B) 4
+C) 5
+D) 2
+Answer: A
+
+Find the lcm of 120, 20
+A) 10
+B) 120
+C) 60
+D) 2
+Answer: B
+
+For a figure drawn using a repeat of forward and right(turnAngle), for any given turnAngle, how can you calculate the smallest repeat count that will give you a closed figure?
+A) val repeatCount = mathx.hcf(turnAngle, 360)/turnAngle
+B) val repeatCount = math.sqrt(turnAngle, 360)/turnAngle
+C) val repeatCount = mathx.lcm(turnAngle, 360)/turnAngle
+D) val repeatCount = 360 / turnAngle
+Answer: C
+
+In the following code, what is the type of len?
+  val len = random(100, 200)
+A) Int
+B) Double
+C) Float
+D) String
+Answer: A
+
+How is an abstraction meant to be used?
+A) with full knowledge of how it is implemented
+B) with full knowledge of what is inside it
+C) without needing to think about how it is implemented
+D) none of the above
+Answer: C
+
+What will the following code draw?
+  def someCommand(n: Int) = {
+    repeat(4){
+        forward(n)
+        right()
+     }
+  }
+  someCommand(5.5)
+A) square
+B) rectangle
+C) circle
+D) nothing. There will be an error
+Answer: D
+
+What information is needed to specify the building block of a pattern?
+A) a shape, a start position, and an end position
+B) a shape, a start position, and an end position and direction
+C) a shape, a start position and direction, and an end position and direction
+D) none of the above
+Answer: C
+
+What is the use of the initRandomGenerator() and initRandomGenerator(seed) commands?
+A) in making drawings with randomness
+B) in making reproducible drawings with randomness
+C) in making well defined drawings
+D) none of the above
+Answer: B
+
+What is the output of the following code?
+  val a = 50 / (15 + (5 * 2))
+  println(a)
+A) 5
+B) 10.33
+C) 1.25
+D) 2
+Answer: D
+
+What is the output of the following code?
+  clear()
+  repeat(360) {
+      forward(2)
+      right(1)
+  }
+A) a figure with 180 sides
+B) a square of size 2 pixels
+C) a circle
+D) a rectangle
+Answer: C
+
+What is the sum of the exterior angles of a triangle?
+A) 240°
+B) 300°
+C) 360°
+D) 120°
+Answer: C
+

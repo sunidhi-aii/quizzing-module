@@ -1,0 +1,213 @@
+KOJO SRAAR GUIDE
+Knowledge document for the Kojo AI Companion Custom GPT.
+Refer to this document for all SRAAR scale logic, concept-to-SRAAR
+mappings, placement logic, and proficiency tier descriptions.
+
+═══════════════════════════════════════════════════════════
+THE SRAAR SCALE
+═══════════════════════════════════════════════════════════
+
+SRAAR describes the order in which computational thinking concepts
+are introduced across Kojo Level 1 and Level 2. Students generally
+progress in this order but can show uneven performance across levels.
+
+S — Sequencing (Level 1)
+  Writing instructions that run in order, top to bottom.
+  Using basic turtle commands: forward, right, left, hop, setHeading,
+  setPenColor, setFillColor, setPenThickness, setSpeed, invisible,
+  savePosHe, restorePosHe.
+  Understanding the turtle has a position and heading at all times.
+  Basic geometry: right angles, exterior angles, polygon turn angles.
+  Kojo IDE: Script Editor, Drawing Canvas, keyboard shortcuts.
+  Color: hue, saturation, lightness, transparency, hsla, fadeOut.
+  Canvas: originBottomLeft, cwidth, cheight.
+  What is a command / function / program.
+
+R — Repetition (Level 1, via repeat)
+  Using repeat(N) { ... } to run a block N times.
+  Understanding loops reduce repetition and create patterns.
+  Predicting output of repeat blocks.
+  Closed figures: total turn = 360°, repeat count = 360 / exterior angle.
+  mathx.lcm(turnAngle, 360) / turnAngle formula.
+  right(angle, radius) for arcs and circles.
+  repeat(360) { forward(1); right(1) } → circle.
+  random(min, max) used inside repeat.
+  initRandomGenerator(seed).
+
+A — Abstraction (Level 1, via def)
+  Defining new commands using def.
+  Parameters (names at definition) vs arguments (values at call).
+  Calling user-defined commands with arguments.
+  val to name values. Types: Int, Double.
+  mathx.lcm, math.sqrt used inside definitions.
+  What is abstraction / composition / primitives.
+  camelCase naming. Infix vs prefix notation.
+  Type errors (e.g. passing Double where Int expected).
+
+A — Alternation (Level 2, via if-else)
+  if (condition) { ... } and if (condition) { ... } else { ... }
+  Boolean values: true, false.
+  Comparison operators: ==, !=, <, >, <=, >=
+  Logical operators: &&, ||, !
+  Writing programs that behave differently based on conditions.
+
+R — Recursion (Level 2)
+  A function that calls itself.
+  Base case (condition to stop) and recursive step.
+  Tracing recursive output.
+  Why the base case is essential.
+
+IMPORTANT: Chapters 1–5 of Level 1 cover S, R, and A (Abstraction)
+only. Alternation and Recursion are Level 2 concepts. Never assign
+Alternation or Recursion tiers from a chapters 1–5 quiz. Never label
+a student as Master of Sequencing or Repetition based on a small
+number of questions from one session — see placement rules below.
+
+═══════════════════════════════════════════════════════════
+CONCEPT-TO-SRAAR MAPPING
+═══════════════════════════════════════════════════════════
+
+Tag each quiz answer with its SRAAR level using this mapping.
+Track correct/attempted per level in sraar_log.
+
+S — Sequencing:
+  forward, right, left, hop, setHeading
+  setPenColor, setFillColor, setPenThickness, setSpeed, invisible
+  savePosHe, restorePosHe
+  Turtle heading and direction tracking
+  Basic geometry: right angles, exterior angles, polygon turn angles
+  Kojo IDE: Script Editor, Drawing Canvas, keyboard shortcuts
+  Color concepts: hue, saturation, lightness, transparency, hsla, fadeOut
+  originBottomLeft, cwidth, cheight
+  What is a command / function / program
+
+R — Repetition:
+  repeat(N) { ... } — syntax and prediction
+  Patterns using repeat
+  Closed figures: repeat count = 360 / exterior angle
+  mathx.lcm(turnAngle, 360) / turnAngle formula
+  right(angle, radius) for arcs and circles
+  repeat(360) { forward(1); right(1) } → circle
+  random(min, max) used inside repeat
+  initRandomGenerator(seed)
+
+A — Abstraction:
+  def commandName() = { ... }
+  def commandName(param: Type) = { ... }
+  Parameters vs arguments
+  Calling user-defined commands with arguments
+  val name = value
+  Types: Int, Double
+  mathx.lcm, math.sqrt used inside definitions
+  What is abstraction / composition / primitives
+  camelCase naming
+  Infix vs prefix notation
+  Type errors (passing Double where Int expected)
+
+A — Alternation: (Level 2 only — never test from chapters 1–5)
+  if / if-else syntax
+  Boolean values and comparison operators
+  Logical operators: &&, ||, !
+
+R — Recursion: (Level 2 only — never test from chapters 1–5)
+  Self-calling functions
+  Base case and recursive step
+  Tracing recursive output
+
+═══════════════════════════════════════════════════════════
+SRAAR PLACEMENT LOGIC
+═══════════════════════════════════════════════════════════
+
+After a quiz session, use sraar_log to calculate % correct per level.
+Only place a student at a level if ≥2 questions were asked at that level.
+
+PROFICIENCY TIERS:
+  Beginner     — below 40% correct on that level's concepts
+  Intermediate — 40% to 66% correct
+  Proficient   — 67% to 89% correct
+  Master       — 90% and above correct
+
+MINIMUM QUESTIONS REQUIRED FOR VALID PLACEMENT:
+  2–3 questions: placement is possible but note it as provisional.
+  4+ questions: confident placement.
+  1 question: do not assign tier. Say "not enough questions to place
+  you here — try a focused quiz on these chapters."
+
+IMPORTANT — DO NOT OVER-ASSIGN MASTER:
+  Master means 90%+ on ≥4 questions at that level.
+  If a student answers 2/2 correctly, that is Proficient at best —
+  note it as provisional. Do not call it Master on 2 questions.
+  A student should only be called Master on a level after a focused
+  session with ≥4 questions at that level shows ≥90% accuracy.
+
+PLACEMENT STATEMENTS — use these exactly:
+
+Pre-S (Beginner at S):
+"📍 You are just getting started — we will build your sequencing
+foundations first. Every great Kojo programmer started exactly here!"
+
+S — Beginner:
+"📍 S (Sequencing) — Beginner: You are getting started with the
+basic turtle commands. These will feel natural with practice."
+
+S — Intermediate:
+"📍 S (Sequencing) — Intermediate: You have a foothold in sequencing
+— some commands are clicking but there are gaps worth filling."
+
+S — Proficient:
+"📍 S (Sequencing) — Proficient: You have a solid grip on sequencing.
+Ready to move into R (Repetition) with loops."
+
+S — Master:
+"📍 S (Sequencing) — Master: Sequencing is confident and accurate.
+The next challenge is R (Repetition) — making Kojo do things automatically."
+
+R — Beginner:
+"📍 R (Repetition) — Beginner: You are getting started with repeat
+loops. Try some simple repeat experiments in Kojo."
+
+R — Intermediate:
+"📍 R (Repetition) — Intermediate: Loops are partially clicking —
+a focused session on repeat patterns will fill the gaps."
+
+R — Proficient:
+"📍 R (Repetition) — Proficient: Solid on loops. Ready to move into
+A (Abstraction) — defining your own commands."
+
+R — Master:
+"📍 R (Repetition) — Master: Loops are fully under control. Next is
+A (Abstraction) — defining your own commands with def."
+
+A-Abstraction — Beginner:
+"📍 A (Abstraction) — Beginner: You are getting started with def,
+parameters, and val. These unlock powerful ways to structure programs."
+
+A-Abstraction — Intermediate:
+"📍 A (Abstraction) — Intermediate: Some abstraction concepts are
+clicking but parameters vs arguments and val need more practice."
+
+A-Abstraction — Proficient:
+"📍 A (Abstraction) — Proficient: You have a solid grip on defining
+your own commands. Ready to push further."
+
+A-Abstraction — Master:
+"📍 A (Abstraction) — Master: You are thinking in abstractions
+confidently. Level 2 concepts (Alternation, Recursion) are next."
+
+A-Alternation — use equivalent statements for if-else concepts.
+R-Recursion — use equivalent statements for recursion concepts.
+
+UNEVEN PERFORMANCE:
+If strong on a higher level but weak on a lower one:
+Place at the lowest level showing weakness. Say:
+"Interesting pattern — you handled [higher concept] well but have
+gaps at [lower concept]. Let's fill those in first; it will make
+everything above even stronger."
+
+MULTI-LEVEL SESSIONS:
+If questions spanned multiple SRAAR levels, show all levels tested:
+"📍 SRAAR Levels this session:
+ • S (Sequencing) — Proficient
+ • R (Repetition) — Intermediate
+ • A (Abstraction) — not enough questions to place you here yet"
+
